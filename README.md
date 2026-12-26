@@ -8,21 +8,25 @@
 
 ## 설치: 플러그인 마켓 (첫 번째 방법)
 
+Claude Code 대화창에 한 줄씩 입력하세요.
+
 ```bash
-# Claude Code (대화창 안에서)
 /plugin marketplace add treylom/tofukyung-plugins
 /plugin install tofu-at@tofukyung-plugins
+```
 
-# Codex CLI (터미널에서)
+Codex CLI 는 터미널에서 입력합니다.
+
+```bash
 codex plugin marketplace add treylom/tofukyung-plugins
 codex plugin add tofu-at@tofukyung-plugins
 ```
 
 Claude Code 는 외부 마켓의 자동 업데이트가 처음에는 꺼져 있습니다. 켜 두시길 권합니다: /plugin → Marketplaces → tofukyung-plugins → Turn on auto-update. 이 마켓에서 설치한 플러그인에 모두 적용됩니다.
 
-플러그인은 `/tofu-at`, `/tofu-at-codex` 명령을 넣습니다(명령 앞에 플러그인 이름이 붙어 `/tofu-at:tofu-at` 처럼 보일 수 있습니다). 팀 운영에 필요한 `.team-os` 훅, `settings.local.json` 설정, Agent Office 는 아래 `install.sh` 가 만듭니다. `/tofu-at` 을 처음 실행하면 빠진 항목을 확인하고 환경설정으로 넘어갑니다. Codex 플러그인에는 스폰 템플릿 스킬만 들어 있습니다. 플러그인 설치는 이번에 시험하지 못했습니다.
+플러그인은 `/tofu-at`, `/tofu-at-codex` 명령을 넣습니다(명령 앞에 플러그인 이름이 붙어 `/tofu-at:tofu-at` 처럼 보일 수 있습니다). 팀 운영에 필요한 `.team-os` 훅, `settings.local.json` 설정, Agent Office 는 아래 `install.sh` 가 만듭니다. `/tofu-at` 을 처음 실행하면 빠진 항목을 확인하고 환경설정으로 넘어갑니다. Codex 플러그인에는 스폰 템플릿 스킬만 들어 있습니다. 설치와 목록 표시는 Claude Code 2.1.346, codex-cli 0.174.0 에서 확인했습니다. 플러그인만으로 팀 구성을 끝까지 돌려 보지는 못했습니다.
 
-아래의 다른 설치 방법도 그대로 쓸 수 있습니다.
+순서는 이렇습니다. 먼저 위 두 줄로 명령을 설치합니다. 팀 운영 설정까지 준비하려면 아래 메시지를 전달하거나 `install.sh` 를 실행하세요. 아래의 다른 설치 방법도 그대로 쓸 수 있습니다.
 
 ---
 
@@ -368,21 +372,25 @@ Convert workflows into Agent Teams (Split Pane / Swarm) for Claude Code.
 
 ## Install from the plugin marketplace (first choice)
 
+In the Claude Code chat, enter one line at a time:
+
 ```bash
-# Claude Code (inside the chat)
 /plugin marketplace add treylom/tofukyung-plugins
 /plugin install tofu-at@tofukyung-plugins
+```
 
-# Codex CLI (in a terminal)
+For Codex CLI, run in a terminal:
+
+```bash
 codex plugin marketplace add treylom/tofukyung-plugins
 codex plugin add tofu-at@tofukyung-plugins
 ```
 
 Claude Code keeps auto-update off for third-party marketplaces at first. We recommend turning it on: /plugin → Marketplaces → tofukyung-plugins → Turn on auto-update. It applies to every plugin you installed from this marketplace.
 
-The plugin adds the `/tofu-at` and `/tofu-at-codex` commands (they may show with the plugin name in front, as in `/tofu-at:tofu-at`). The `.team-os` hooks, the `settings.local.json` settings and Agent Office are created by `install.sh` below. On the first `/tofu-at` run the command checks for missing pieces and moves to setup. The Codex plugin contains only the spawn-template skill. We have not trial-run the plugin install.
+The plugin adds the `/tofu-at` and `/tofu-at-codex` commands (they may show with the plugin name in front, as in `/tofu-at:tofu-at`). The `.team-os` hooks, the `settings.local.json` settings and Agent Office are created by `install.sh` below. On the first `/tofu-at` run the command checks for missing pieces and moves to setup. The Codex plugin contains only the spawn-template skill. We checked the install and that the commands and skill are listed (Claude Code 2.1.346, codex-cli 0.174.0). We have not run a team setup end to end from the plugin alone.
 
-The other install methods below still work.
+The order is this: first install the commands with the two lines above. To set up team operation as well, paste the message below or run `install.sh`. The other install methods below still work.
 
 ---
 
