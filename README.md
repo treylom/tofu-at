@@ -6,6 +6,26 @@
 
 ---
 
+## 설치: 플러그인 마켓 (첫 번째 방법)
+
+```bash
+# Claude Code (대화창 안에서)
+/plugin marketplace add treylom/tofukyung-plugins
+/plugin install tofu-at@tofukyung-plugins
+
+# Codex CLI (터미널에서)
+codex plugin marketplace add treylom/tofukyung-plugins
+codex plugin add tofu-at@tofukyung-plugins
+```
+
+Claude Code 는 외부 마켓의 자동 업데이트가 처음에는 꺼져 있습니다. 켜 두시길 권합니다: /plugin → Marketplaces → tofukyung-plugins → Turn on auto-update. 이 마켓에서 설치한 플러그인에 모두 적용됩니다.
+
+플러그인은 `/tofu-at`, `/tofu-at-codex` 명령을 넣습니다(명령 앞에 플러그인 이름이 붙어 `/tofu-at:tofu-at` 처럼 보일 수 있습니다). 팀 운영에 필요한 `.team-os` 훅, `settings.local.json` 설정, Agent Office 는 아래 `install.sh` 가 만듭니다. `/tofu-at` 을 처음 실행하면 빠진 항목을 확인하고 환경설정으로 넘어갑니다. Codex 플러그인에는 스폰 템플릿 스킬만 들어 있습니다. 플러그인 설치는 이번에 시험하지 못했습니다.
+
+아래의 다른 설치 방법도 그대로 쓸 수 있습니다.
+
+---
+
 > ## 💡 Claude Code에 아래 메시지를 그대로 전달하면 가장 정확하게 설치됩니다
 >
 > ```
@@ -343,6 +363,26 @@ WSL 초기 설정부터 전체 설치 과정을 담은 한국어 가이드:
 > 🇰🇷 한국어 가이드는 위에 있습니다. [Korean guide is above ↑](#tofu-at-tofu-agent-teams)
 
 Convert workflows into Agent Teams (Split Pane / Swarm) for Claude Code.
+
+---
+
+## Install from the plugin marketplace (first choice)
+
+```bash
+# Claude Code (inside the chat)
+/plugin marketplace add treylom/tofukyung-plugins
+/plugin install tofu-at@tofukyung-plugins
+
+# Codex CLI (in a terminal)
+codex plugin marketplace add treylom/tofukyung-plugins
+codex plugin add tofu-at@tofukyung-plugins
+```
+
+Claude Code keeps auto-update off for third-party marketplaces at first. We recommend turning it on: /plugin → Marketplaces → tofukyung-plugins → Turn on auto-update. It applies to every plugin you installed from this marketplace.
+
+The plugin adds the `/tofu-at` and `/tofu-at-codex` commands (they may show with the plugin name in front, as in `/tofu-at:tofu-at`). The `.team-os` hooks, the `settings.local.json` settings and Agent Office are created by `install.sh` below. On the first `/tofu-at` run the command checks for missing pieces and moves to setup. The Codex plugin contains only the spawn-template skill. We have not trial-run the plugin install.
+
+The other install methods below still work.
 
 ---
 

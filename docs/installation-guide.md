@@ -146,6 +146,19 @@ git --version      # git
 
 ### 1.2 tofu-at 다운로드
 
+#### 플러그인 마켓으로 설치 (첫 번째 방법)
+
+Claude Code 를 켜고 대화창에 한 줄씩 입력합니다.
+
+```
+/plugin marketplace add treylom/tofukyung-plugins
+/plugin install tofu-at@tofukyung-plugins
+```
+
+Claude Code 는 외부 마켓의 자동 업데이트가 처음에는 꺼져 있습니다. 켜 두시길 권합니다: /plugin → Marketplaces → tofukyung-plugins → Turn on auto-update. 이 마켓에서 설치한 플러그인에 모두 적용됩니다.
+
+플러그인은 명령을 넣습니다. `.team-os`, `settings.local.json`, Agent Office 까지 준비하려면 아래 방법의 `install.sh` 를 실행합니다. Codex CLI 는 `codex plugin marketplace add treylom/tofukyung-plugins` 뒤 `codex plugin add tofu-at@tofukyung-plugins` 입니다(스폰 템플릿 스킬만 들어 있습니다).
+
 #### 방법 A: 원라인 설치 (가장 간단)
 
 프로젝트 폴더에서 실행:
